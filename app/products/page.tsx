@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useMemo, useState } from "react";
 import { products } from "../data/products";
 
@@ -86,7 +87,7 @@ export default function ProductsPage() {
           {visibleProducts.map((product) => (
             <article key={product.id} className="tile overflow-hidden">
               {product.image ? (
-                <div className="relative h-56 w-full md:h-64">
+                <div className="relative h-96 w-full md:h-94">
                   <Image
                     src={product.image}
                     alt={product.name}
@@ -98,7 +99,7 @@ export default function ProductsPage() {
                   />
                 </div>
               ) : (
-                <div className="grid h-56 place-items-center bg-(--bg-2) px-5 text-center text-sm font-semibold tracking-wide text-(--ink-1) md:h-64">
+                <div className="grid h-96 place-items-center bg-(--bg-2) px-5 text-center text-sm font-semibold tracking-wide text-(--ink-1) md:h-94">
                   Image URL to be added
                 </div>
               )}
@@ -126,6 +127,12 @@ export default function ProductsPage() {
                     <span className="font-semibold text-(--ink-0)">Typical Weight / Range:</span>{" "}
                     {product.output}
                   </p>
+                </div>
+
+                <div className="pt-1">
+                  <Link href="/contact" className="cta cta-main">
+                    Get Quote
+                  </Link>
                 </div>
               </div>
             </article>
