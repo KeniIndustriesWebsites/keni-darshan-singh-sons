@@ -17,7 +17,7 @@ export const products: ProductItem[] = [
     summary:
       "Precision aluminum housing with stable dimensions for routing, safety, and enclosure strength.",
     output: "0.2 to 1.0 kg per piece",
-    image: "https://3.imimg.com/data3/CC/FM/MY-6855446/standard-range-enclosures-500x500.jpg",
+    image: "",
   },
   {
     id: "DS-102",
@@ -27,7 +27,7 @@ export const products: ProductItem[] = [
     summary:
       "Thermally efficient body with fin geometry for improved heat dissipation and outdoor durability.",
     output: "0.8 to 3.5 kg per piece",
-    image: "https://5.imimg.com/data5/SELLER/Default/2022/8/QF/BD/FQ/5434929/40-70w-pdc-pressure-die-casting-frame-led-street-light-fixture.png",
+    image: "",
   },
   {
     id: "DS-103",
@@ -37,7 +37,7 @@ export const products: ProductItem[] = [
     summary:
       "Zinc and aluminum die cast hardware components with clean finish and repeat fitment.",
     output: "0.1 to 0.6 kg per piece",
-    image: "https://m.media-amazon.com/images/I/617mYLMRPgL._AC_UF1000,1000_QL80_.jpg",
+    image: "",
   },
   {
     id: "DS-104",
@@ -47,7 +47,7 @@ export const products: ProductItem[] = [
     summary:
       "Lightweight cast end cover with controlled concentricity for motor and drive assemblies.",
     output: "0.4 to 1.8 kg per piece",
-    image: "https://5.imimg.com/data5/SELLER/Default/2022/8/IH/KL/KJ/100277445/aluminium-motor-end-cover-die-casting.jpg",
+    image: "",
   },
   {
     id: "DS-105",
@@ -57,7 +57,7 @@ export const products: ProductItem[] = [
     summary:
       "Pressure-tight component casting profile suitable for pump, fluid, and transfer system assemblies.",
     output: "0.7 to 4.0 kg per piece",
-    image: "https://3.imimg.com/data3/IN/QV/MY-11987658/pumps-body-casings-and-impellers-500x500.jpeg",
+    image: "",
   },
   {
     id: "DS-106",
@@ -67,7 +67,47 @@ export const products: ProductItem[] = [
     summary:
       "Compact structural bracket manufactured for high-volume supply with stable thread quality.",
     output: "0.05 to 0.4 kg per piece",
-    image: "https://topsbest-precision.com/wp-content/uploads/2026/02/1-3.png",
+    image: "",
+  },
+  {
+    id: "DS-107",
+    name: "Aluminum Heat Sink Body",
+    type: "Die Cast Components",
+    model: "Traded",
+    summary:
+      "Die cast heat sink body profile designed for thermal transfer in electronics and lighting assemblies.",
+    output: "0.25 to 2.2 kg per piece",
+    image: "",
+  },
+  {
+    id: "DS-108",
+    name: "Transmission Cover Plate",
+    type: "Die Cast Components",
+    model: "Traded",
+    summary:
+      "Close-tolerance aluminum transmission and gearbox cover parts supplied for machining-ready operations.",
+    output: "0.45 to 3.2 kg per piece",
+    image: "",
+  },
+  {
+    id: "DS-109",
+    name: "Compressor End Housing",
+    type: "Die Cast Components",
+    model: "Traded",
+    summary:
+      "Pressure-capable housing component profile suitable for compressor and fluid handling assemblies.",
+    output: "0.6 to 4.8 kg per piece",
+    image: "",
+  },
+  {
+    id: "DS-110",
+    name: "Control Panel Enclosure Frame",
+    type: "Die Cast Components",
+    model: "Traded",
+    summary:
+      "Rigid die cast enclosure frames traded for electrical and industrial control cabinet integration.",
+    output: "0.3 to 1.6 kg per piece",
+    image: "",
   },
   {
     id: "DS-201",
@@ -87,6 +127,66 @@ export const products: ProductItem[] = [
     summary:
       "Forged steel gear blanks supplied for precision machining in automotive and industrial transmissions.",
     output: "Small to large diameter blanks on requirement",
+    image: "",
+  },
+  {
+    id: "DS-203",
+    name: "Forged Shaft Stub",
+    type: "Forged Components",
+    model: "Traded",
+    summary:
+      "Forged shaft stubs for driveline and rotating equipment requiring high torsional strength.",
+    output: "1 kg to 40 kg per piece",
+    image: "",
+  },
+  {
+    id: "DS-204",
+    name: "Forged Coupling Hub",
+    type: "Forged Components",
+    model: "Traded",
+    summary:
+      "Machining-grade forged coupling hubs suited for industrial motor, pump, and transmission systems.",
+    output: "0.8 kg to 18 kg per piece",
+    image: "",
+  },
+  {
+    id: "DS-205",
+    name: "Forged Yoke",
+    type: "Forged Components",
+    model: "Traded",
+    summary:
+      "Forged yokes with controlled grain flow direction for high-load mechanical linkage systems.",
+    output: "0.6 kg to 14 kg per piece",
+    image: "",
+  },
+  {
+    id: "DS-206",
+    name: "Forged Clevis Bracket",
+    type: "Forged Components",
+    model: "Traded",
+    summary:
+      "Forged bracket geometry for high-shock load handling in utility and heavy equipment assemblies.",
+    output: "0.4 kg to 9 kg per piece",
+    image: "",
+  },
+  {
+    id: "DS-207",
+    name: "Forged Bearing Race Blank",
+    type: "Forged Components",
+    model: "Traded",
+    summary:
+      "Forged ring and race blanks supplied for precision turning and bearing component manufacturing.",
+    output: "0.5 kg to 12 kg per piece",
+    image: "",
+  },
+  {
+    id: "DS-208",
+    name: "Forged Valve Body Preform",
+    type: "Forged Components",
+    model: "Traded",
+    summary:
+      "Near-net forged preforms used in valve and flow-control bodies for pressure-rated applications.",
+    output: "0.7 kg to 20 kg per piece",
     image: "",
   },
 ];

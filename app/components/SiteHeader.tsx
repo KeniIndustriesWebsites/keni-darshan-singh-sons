@@ -19,30 +19,20 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-(--line) bg-white/90 backdrop-blur-md">
       <div className="layout-shell flex items-center justify-between gap-4 py-4">
-        <div className="grid items-center gap-2 sm:grid-cols-[58px_1fr]">
-          <Link
-            href="/"
-            aria-label="Darshan Singh and Sons Home"
-            className="relative h-[52px] w-[58px] overflow-hidden"
-          >
-            <Image
-              src="/darshansinghandsons.png"
-              alt="Darshan Singh and Sons logo"
-              fill
-              sizes="58px"
-              className="object-contain"
-              priority
-            />
-          </Link>
-          <div>
-            <Link href="/" className="headline text-[1.28rem] font-extrabold text-(--ink-0)">
-              Darshan Singh and Sons
-            </Link>
-            <p className="mt-1 text-[0.7rem] uppercase tracking-[0.2em] text-(--ink-1)">
-              Die cast and forged product trading
-            </p>
-          </div>
-        </div>
+        <Link
+          href="/"
+          aria-label="Darshan Singh and Sons Home"
+          className="relative h-[52px] w-[58px] overflow-hidden"
+        >
+          <Image
+            src="/darshansinghandsons.png"
+            alt="Darshan Singh and Sons logo"
+            fill
+            sizes="58px"
+            className="object-contain"
+            priority
+          />
+        </Link>
 
         <button
           type="button"
