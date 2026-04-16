@@ -1,8 +1,19 @@
+import Image from "next/image";
+
 export function SiteFooter() {
   return (
     <footer className="mt-14 border-t border-(--line) bg-(--bg-1)">
       <div className="layout-shell grid gap-6 py-9 md:grid-cols-[1.1fr_0.9fr]">
         <div>
+          <div className="relative mb-3 h-18 w-20 overflow-hidden">
+            <Image
+              src="/darshansinghandsons.png"
+              alt="Darshan Singh and Sons logo"
+              fill
+              sizes="80px"
+              className="object-contain"
+            />
+          </div>
           <p className="headline text-xl font-extrabold text-(--ink-0)">Darshan Singh and Sons</p>
           <p className="mt-2 max-w-2xl text-sm leading-7 text-(--ink-1)">
             Trading company supplying die cast and forged industrial components

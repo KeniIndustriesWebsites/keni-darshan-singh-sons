@@ -20,6 +20,24 @@ export const metadata: Metadata = {
   title: "Darshan Singh and Sons | Die Cast and Forged Product Traders",
   description:
     "Darshan Singh and Sons is a Ludhiana-based trading company supplying die cast and forged products for industrial buyers.",
+  icons: {
+    icon: [{ url: "/darshansinghandsons.png", type: "image/png" }],
+    shortcut: [{ url: "/darshansinghandsons.png", type: "image/png" }],
+    apple: [{ url: "/darshansinghandsons.png", type: "image/png" }],
+  },
+  openGraph: {
+    title: "Darshan Singh and Sons | Die Cast and Forged Product Traders",
+    description:
+      "Trading company supplying die cast and forged products for industrial buyers.",
+    images: ["/darshansinghandsons.png"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Darshan Singh and Sons",
+    description:
+      "Die cast and forged product trading for industrial buyers.",
+    images: ["/darshansinghandsons.png"],
+  },
 };
 
 export default function RootLayout({
