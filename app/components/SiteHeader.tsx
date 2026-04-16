@@ -49,7 +49,7 @@ export function SiteHeader() {
           aria-expanded={isMenuOpen}
           aria-label="Toggle navigation menu"
           onClick={() => setIsMenuOpen((open) => !open)}
-          className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-(--line) bg-(--bg-2) text-(--ink-0) transition hover:border-(--brand) md:hidden"
+          className="inline-flex h-10 w-10 items-center justify-center border border-(--line) bg-(--bg-2) text-(--ink-0) transition hover:border-(--signal) md:hidden"
         >
           {isMenuOpen ? (
             <svg
@@ -86,11 +86,11 @@ export function SiteHeader() {
             <Link
               key={item.href}
               href={item.href}
-              className={`rounded-full border px-4 py-2 text-sm font-semibold transition ${
+              className={`border px-4 py-2 text-xs font-semibold uppercase tracking-[0.08em] transition ${
                 pathname === item.href ||
                 (item.href !== "/" && pathname.startsWith(item.href))
                   ? "border-(--brand) bg-(--brand) text-white"
-                  : "border-(--line) bg-white text-(--ink-0) hover:-translate-y-0.5 hover:border-(--brand) hover:text-(--brand)"
+                  : "border-(--line) bg-white text-(--ink-0) hover:border-(--signal) hover:text-(--signal)"
               }`}
             >
               {item.label}
@@ -110,11 +110,11 @@ export function SiteHeader() {
               key={item.href}
               href={item.href}
               onClick={() => setIsMenuOpen(false)}
-              className={`rounded-xl border px-4 py-2.5 text-sm font-semibold transition ${
+              className={`border px-4 py-2.5 text-xs font-semibold uppercase tracking-[0.08em] transition ${
                 pathname === item.href ||
                 (item.href !== "/" && pathname.startsWith(item.href))
                   ? "border-(--brand) bg-(--brand) text-white"
-                  : "border-(--line) bg-white text-(--ink-0) hover:border-(--brand) hover:text-(--brand)"
+                  : "border-(--line) bg-white text-(--ink-0) hover:border-(--signal) hover:text-(--signal)"
               }`}
             >
               {item.label}

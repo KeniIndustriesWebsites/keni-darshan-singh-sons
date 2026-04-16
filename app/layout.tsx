@@ -1,19 +1,20 @@
 import type { Metadata } from "next";
-import { Nunito_Sans, Syne } from "next/font/google";
+import { Epilogue, Public_Sans } from "next/font/google";
 import { ScrollReveal } from "./components/ScrollReveal";
 import { SiteFooter } from "./components/SiteFooter";
 import { SiteHeader } from "./components/SiteHeader";
 import "./globals.css";
 
-const nunito = Nunito_Sans({
-  variable: "--font-nunito",
+const publicSans = Public_Sans({
+  variable: "--font-public-sans",
   subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
 });
 
-const syne = Syne({
-  variable: "--font-syne",
+const epilogue = Epilogue({
+  variable: "--font-epilogue",
   subsets: ["latin"],
-  weight: ["500", "700", "800"],
+  weight: ["700", "800", "900"],
 });
 
 export const metadata: Metadata = {
@@ -46,7 +47,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${nunito.variable} ${syne.variable}`}>
+    <html lang="en" className={`${publicSans.variable} ${epilogue.variable}`}>
       <body className="site-root">
         <ScrollReveal />
         <SiteHeader />

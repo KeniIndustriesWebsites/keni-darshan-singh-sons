@@ -1,22 +1,24 @@
 @import "tailwindcss";
 
 :root {
-  --bg-0: #f4fbf6;
-  --bg-1: #ffffff;
-  --bg-2: #e9f7ed;
-  --ink-0: #132d24;
-  --ink-1: #396354;
-  --line: #c2dfcd;
-  --brand: #147c4a;
-  --brand-strong: #0f5f39;
-  --signal: #ffd267;
+  --bg-0: #fbf9f4;
+  --bg-1: #f5f3ee;
+  --bg-2: #ffffff;
+  --bg-3: #eae8e3;
+  --ink-0: #1b1c19;
+  --ink-1: #3f4948;
+  --line: #bfc8c7;
+  --brand: #003331;
+  --brand-strong: #004b49;
+  --signal: #ab3500;
+  --signal-strong: #fe6a34;
 }
 
 @theme inline {
   --color-background: var(--bg-0);
   --color-foreground: var(--ink-0);
-  --font-sans: var(--font-nunito);
-  --font-display: var(--font-syne);
+  --font-sans: var(--font-public-sans);
+  --font-display: var(--font-epilogue);
 }
 
 * {
@@ -33,12 +35,12 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  font-family: var(--font-nunito), "Segoe UI", sans-serif;
+  font-family: var(--font-public-sans), "Segoe UI", sans-serif;
   color: var(--ink-0);
   background:
-    radial-gradient(circle at 12% 10%, #d4ffe4 0%, transparent 24%),
-    radial-gradient(circle at 92% 2%, #f7ffd4 0%, transparent 21%),
-    linear-gradient(180deg, #f8fff9 0%, #edf7ef 100%);
+    radial-gradient(circle at 8% -8%, rgba(0, 75, 73, 0.16) 0%, transparent 32%),
+    radial-gradient(circle at 98% 3%, rgba(171, 53, 0, 0.14) 0%, transparent 28%),
+    linear-gradient(180deg, #fdfcf6 0%, #f4f2eb 100%);
 }
 
 .layout-shell {
@@ -47,34 +49,30 @@ body {
 }
 
 .panel {
-  border: 1px solid var(--line);
-  border-radius: 1.35rem;
   background: var(--bg-1);
-  box-shadow: 0 20px 48px rgba(19, 45, 36, 0.09);
+  box-shadow: 0 20px 44px rgba(27, 28, 25, 0.07);
 }
 
 .tile {
-  border: 1px solid var(--line);
-  border-radius: 1.05rem;
-  background: linear-gradient(145deg, #ffffff 0%, #f1f9f3 100%);
+  background: var(--bg-2);
+  box-shadow: 0 10px 22px rgba(27, 28, 25, 0.06);
 }
 
 .headline {
-  font-family: var(--font-syne), "Segoe UI", sans-serif;
-  letter-spacing: 0.01em;
+  font-family: var(--font-epilogue), "Segoe UI", sans-serif;
+  letter-spacing: -0.02em;
 }
 
 .tone-chip {
   display: inline-flex;
   align-items: center;
-  border-radius: 999px;
-  border: 1px solid rgba(15, 95, 57, 0.24);
-  background: rgba(20, 124, 74, 0.11);
-  color: #0f5f39;
-  padding: 0.34rem 0.8rem;
-  font-size: 0.75rem;
-  font-weight: 800;
-  letter-spacing: 0.05em;
+  border: 1px solid rgba(0, 75, 73, 0.24);
+  background: rgba(0, 75, 73, 0.08);
+  color: var(--brand);
+  padding: 0.36rem 0.72rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
   text-transform: uppercase;
 }
 
@@ -87,22 +85,22 @@ body {
 .hero-grid::before {
   content: "";
   position: absolute;
-  inset: -40% -20% auto auto;
+  inset: -28% -12% auto auto;
   width: 410px;
   height: 410px;
-  border-radius: 999px;
-  background: radial-gradient(circle, rgba(20, 124, 74, 0.16), transparent 62%);
+  background: linear-gradient(135deg, rgba(0, 75, 73, 0.2), transparent 70%);
+  clip-path: polygon(0 0, 100% 0, 100% 62%, 56% 100%, 0 78%);
   z-index: -1;
 }
 
 .hero-grid::after {
   content: "";
   position: absolute;
-  inset: auto auto -35% -15%;
+  inset: auto auto -24% -12%;
   width: 340px;
   height: 340px;
-  border-radius: 999px;
-  background: radial-gradient(circle, rgba(255, 210, 103, 0.21), transparent 64%);
+  background: linear-gradient(135deg, rgba(171, 53, 0, 0.2), transparent 68%);
+  clip-path: polygon(0 24%, 72% 0, 100% 100%, 0 100%);
   z-index: -1;
 }
 
@@ -110,42 +108,46 @@ body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border-radius: 999px;
-  padding: 0.8rem 1.45rem;
-  font-size: 0.9rem;
-  font-weight: 800;
+  padding: 0.78rem 1.3rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
   transition: 180ms ease;
 }
 
 .cta-main {
-  background: linear-gradient(90deg, var(--brand) 0%, var(--brand-strong) 100%);
+  background: linear-gradient(120deg, var(--brand) 0%, var(--brand-strong) 100%);
   color: white;
+  box-shadow: 4px 4px 0 var(--signal-strong);
 }
 
 .cta-main:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 12px 24px rgba(20, 124, 74, 0.23);
+  transform: translate(4px, -4px);
 }
 
 .cta-alt {
   background: white;
-  border: 1px solid rgba(19, 45, 36, 0.26);
-  color: var(--ink-0);
+  border: 2px solid rgba(0, 75, 73, 0.65);
+  color: var(--brand);
 }
 
 .cta-alt:hover {
-  transform: translateY(-2px);
-  border-color: rgba(15, 95, 57, 0.55);
+  transform: translate(3px, -3px);
+  border-color: rgba(171, 53, 0, 0.7);
+  color: var(--signal);
 }
 
 .shine-divider {
-  height: 1px;
+  height: 2px;
   width: 100%;
   background: linear-gradient(
     90deg,
-    transparent 0%,
-    rgba(20, 124, 74, 0.75) 28%,
-    rgba(19, 45, 36, 0.75) 68%,
+    var(--brand) 0%,
+    var(--brand) 38%,
+    var(--signal) 38%,
+    var(--signal) 62%,
+    transparent 62%,
     transparent 100%
   );
 }
